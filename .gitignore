@@ -2,4 +2,4 @@ echo "terraform.tfvars" >> .gitignore
 echo ".terraform/" >> .gitignore
 echo "*.tfstate" >> .gitignore
 echo "*.tfstate.backup" >> .gitignore
-echo ".terraform.lock.hcl" >> .gitignore
+echo ".terraform.lock.hcl" >> .gitignore.terraform/
